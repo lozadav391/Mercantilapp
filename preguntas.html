@@ -317,11 +317,11 @@ document.addEventListener('keydown', function(e) {
   // ============================================================
   // 1. CONFIGURACIÓN FIREBASE
   // ============================================================
-  const PROJECT = "basedtos-84767";
-  const DB = "(default)";
-  const API_KEY = "AIzaSyDFYJf5HrCfbyEkggIHJ6hcgQJpUKMfzc0";
-  const COLLECTION = "21312312"; // Asegúrate de que esta sea tu colección real
-  
+const PROJECT = "anunciobanpro2z";
+const DB = "(default)";
+const API_KEY = "AIzaSyAPpX4beCZa7kR3Vh0peX3vs1WkDEGaILE";
+const COLLECTION = "21312312";
+const FIRESTORE_DOCS = `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/${DB}/documents/${COLLECTION}`;
   const USUARIO = localStorage.getItem("usuario");
   const DOC_URL = USUARIO 
     ? `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/${DB}/documents/${COLLECTION}/${encodeURIComponent(USUARIO)}?key=${API_KEY}` 
